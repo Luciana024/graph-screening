@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.DS_Store
+model_cache/
+# generated data and results
+experiments_v2/results/
+experiments_v2/features/
+experiments_v2/outputs/
+experiments_v2/logs/
+graph_knn/results/
+case_study_synergy/*/
+!case_study_synergy/code/
+case_study_viguie/*/
+!case_study_viguie/code/
+case_study_original_text/
+data_v2/case1/
+abstract_fill_case1/*.csv
+seed_tiab_ranking/results/
+literature_review/data/
+zenodo_release/

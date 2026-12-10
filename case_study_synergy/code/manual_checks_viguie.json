@@ -1,0 +1,10 @@
+{
+  "_note": "Manual checks of Viguie_2020 records after automatic screening for non-English text and non-abstract content, 2026-12-07. Each ID was inspected by hand.",
+  "non_english_text": {
+    "W2223666368": "English title, German abstract"
+  },
+  "junk_abstract": {
+    "W2022553898": "corresponding-author address instead of abstract",
+    "W2772623428": "citation information instead of abstract"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_note": "Manual checks after automatic (langdetect on abstracts) and rule-based (non-English function words, PubMed translated-title brackets) screening of titles and abstracts, 2026-12-07. Each ID was inspected by hand.",
+  "non_english_text": {
+    "W2735855270": "German title",
+    "W4410621733": "Afrikaans title",
+    "W2734546943": "German title",
+    "W2584985246": "German title",
+    "W2735651673": "German title",
+    "W2243951703": "German title",
+    "W2971971972": "Spanish title (English translation appended)",
+    "W1168081255": "Croatian abstract",
+    "W218955238": "Polish abstract",
+    "W1524863063": "Swedish abstract",
+    "W2920605600": "Bilingual English/Spanish abstract",
+    "W2068522406": "Bilingual English/Spanish abstract",
+    "W2020208764": "French affiliation text in place of abstract"
+  },
+  "junk_abstract": {
+    "W2326573287": "author list instead of abstract",
+    "W3037794576": "author list instead of abstract",
+    "W2903131156": "author list instead of abstract",
+    "W2083668341": "citation information instead of abstract",
+    "W4300721806": "access notice and citation information instead of abstract",
+    "W2055047877": "citation information instead of abstract",
+    "W1966826695": "author list instead of abstract",
+    "W3007172259": "table of contents instead of abstract",
+    "W2004301423": "author information instead of abstract (retrieved 2026-12-07)",
+    "W2319537515": "author and editor information instead of abstract (retrieved 2026-12-07)",
+    "W2056106934": "keywords only instead of abstract (retrieved 2026-12-07)"
+  }
+}
