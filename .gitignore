@@ -18,3 +18,7 @@ abstract_fill_case1/*.csv
 seed_tiab_ranking/results/
 literature_review/data/
 zenodo_release/
+# seed-paper inputs (identifiers and titles only)
+!case_study_synergy/seeds/
+case_study_synergy/seeds/*
+!case_study_synergy/seeds/seeds_van_Ballegooijen_2024.csv

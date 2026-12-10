@@ -1,7 +1,6 @@
 # Graph-enhanced literature screening
 
-Code for the article *Enhancing Literature Screening via Graph Modelling* ([citation and DOI to be
-added on publication]).
+Code for the article *Integrating Citation and Semantic Relations for Literature Screening: When Do Graph Neural Networks Help?* ([citation and DOI to be added on publication]).
 
 The workflow predicts the relevance of candidate articles in a systematic review from two sources of
 information: Sentence-BERT (SBERT) representations of the title and/or abstract of each article, and
@@ -10,9 +9,9 @@ The repository contains the code for building the three corpora and their graphs
 evaluating all models on 25 cross-validation splits, and for producing every table and figure of the
 article.
 
-The data produced by this code (candidate identifiers, labels, seed papers, embeddings, edge lists,
-splits and the predictions of every model) are archived at https://doi.org/10.5281/zenodo.25034992. With that deposit, the results
-can be checked and the graph models rerun without rebuilding the corpora.
+Case Studies 2 and 3 are built from the public SYNERGY+ dataset (https://doi.org/10.34894/DDCVCV);
+the seed papers of both case studies are included in this repository. The Case Study 1 dataset is
+available from the corresponding author on reasonable request.
 
 ## Repository layout
 
@@ -85,11 +84,14 @@ python case_study_synergy/code/build_original_text.py case3
 ```
 
 `manual_checks_*.json` list the records verified by hand as non-English and the texts that are not
-abstracts.
+abstracts. The seed papers are given in `case_study_synergy/seeds/seeds_van_Ballegooijen_2024.csv`
+(Case Study 2: the trials included both in Meerwijk et al., 2016, and in the review) and derived by
+`prepare_case3.py` from `case_study_viguie/prior_review_references.json` (Case Study 3: the studies
+cited by the five earlier reviews named by Viguié et al. that the map included).
 
 **Case Study 1.** The records were exported from Web of Science, Scopus, Google Scholar and Semantic
-Scholar and cannot be redistributed. The DOIs, labels, seed papers and splits are in the data deposit;
-`data_v2/code/build_case1_v2.py` documents how the dataset was assembled, and
+Scholar and cannot be redistributed; the dataset is available from the corresponding author on
+reasonable request. `data_v2/code/build_case1_v2.py` documents how the dataset was assembled, and
 `seed_tiab_ranking/code/run_seed_tiab.py` how the seed papers were encoded.
 
 ### 2. Features and graphs
@@ -128,7 +130,6 @@ ranking).
 ```bash
 python make_combined.py orig v2        # Tables 1-3, S1-S5 and all figures -> outputs/overleaf_orig_v2/
 python make_flow.py <output.pdf>       # record flow of the three candidate pools
-python build_zenodo_release.py         # data deposit
 ```
 
 ## Main scripts
@@ -151,4 +152,4 @@ MIT (see `LICENSE`).
 
 ## Citation
 
-Li, F., Wu, M., Sinclair, M., & Li, L. (2026). Enhancing Literature Screening via Graph Modelling. *Scientific Reports* [DOI to be added on publication].
+Li, F., Wu, M., Sinclair, M., & Li, L. (2026). Integrating Citation and Semantic Relations for Literature Screening: When Do Graph Neural Networks Help? *Scientific Reports* [DOI to be added on publication].

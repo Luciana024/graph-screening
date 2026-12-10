@@ -1,0 +1,18 @@
+openalex_id,ref,first_author,year,direct_indirect,corpus_title,corpus_label_included,corpus_has_abstract
+W1986974900,28,Tyrer,2003,Direct,Randomized controlled trial of brief cognitive behaviour therapy versus treatment as usual in recurrent deliberate self-harm: the POPMACT study,1,1
+W1981377458,30,Donaldson,2005,Indirect,Treatment for Adolescents Following a Suicide Attempt: Results of a Pilot Trial,1,1
+W1971729926,34,Rudd,2015,Direct,Brief Cognitive-Behavioral Therapy Effects on Post-Treatment Suicide Attempts in a Military Sample: Results of a Randomized Clinical Trial With 2-Year Follow-Up,1,1
+W2131310813,35,Husain,2014,Direct,Brief psychological intervention after self-harm: randomised controlled trial from Pakistan,1,1
+W2169253176,37,Esposito-Smythers,2011,Direct,Treatment of co-occurring substance abuse and suicidality among adolescents: A randomized trial.,1,1
+W2120220100,39,Linehan,2006,Direct,Two-Year Randomized Controlled Trial and Follow-up of Dialectical Behavior Therapy vs Therapy by Experts for Suicidal Behaviors and Borderline Personality Disorder,1,1
+W2031189130,40,Brown,2005,Direct,Cognitive Therapy for the Prevention of Suicide Attempts,1,1
+W2156343798,41,Verheul,2003,Direct,Dialectical behaviour therapy for women with borderline personality disorder,1,1
+W2291992041,42,Gysin-Maillart,2016,Direct,A Novel Brief Therapy for Patients Who Attempt Suicide: A 24-months Follow-Up Randomized Controlled Study of the Attempted Suicide Short Intervention Program (ASSIP),1,1
+W1998789286,49,van der Sande,1997,Indirect,Intensive in-patient and community intervention versus routine care after attempted suicide,1,1
+W2127089902,50,Bateman & Fonagy,2009,Indirect,Randomized Controlled Trial of Outpatient Mentalization-Based Treatment Versus Structured Clinical Management for Borderline Personality Disorder,1,1
+W2119037291,61,Comtois,2011,Direct,Collaborative assessment and management of suicidality (CAMS): feasibility trial for next-day appointment services,1,1
+W2164291517,63,Rudd,1996,Indirect,Effectiveness of an outpatient intervention targeting suicidal young adults: Preliminary results.,1,1
+W2169907917,64,Salkovskis,1990,Indirect,Cognitive-Behavioural Problem Solving in the Treatment of Patients who Repeatedly Attempt Suicide a Controlled Trial,1,1
+W2046212115,66,Diamond,2010,Indirect,Attachment-Based Family Therapy for Adolescents with Suicidal Ideation: A Randomized Controlled Trial,1,1
+W2074874714,67,Morthorst,2012,Indirect,Effect of assertive outreach after suicide attempt in the AID (assertive intervention for deliberate self harm) trial: randomised controlled trial,1,1
+W2053178680,68,Hvid,2011,Indirect,"Preventing repetition of attempted suicide—II. The Amager Project, a randomized controlled trial",1,1
