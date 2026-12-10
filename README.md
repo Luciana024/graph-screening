@@ -11,7 +11,7 @@ evaluating all models on 25 cross-validation splits, and for producing every tab
 article.
 
 The data produced by this code (candidate identifiers, labels, seed papers, embeddings, edge lists,
-splits and the predictions of every model) are archived at https://doi.org/10.5281/zenodo.25032458. With that deposit, the results
+splits and the predictions of every model) are archived at https://doi.org/10.5281/zenodo.25034992. With that deposit, the results
 can be checked and the graph models rerun without rebuilding the corpora.
 
 ## Repository layout
